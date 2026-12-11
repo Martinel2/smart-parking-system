@@ -1,0 +1,15 @@
+.DS_Store
+*.bak
+*.log
+*.jou
+build/
+Debug/
+output_files/
+db/
+incremental_db/
+.Xil/
+
+.env
+.env.*
+!.env.example
+.DS_Store
